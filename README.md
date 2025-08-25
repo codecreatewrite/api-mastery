@@ -39,8 +39,8 @@ src/
     models/        # Pydantic models
     services/      # orchestration/business logic
     utils/         # helpers (retry, logging)
-  tests/
-  examples/
+tests/
+examples/
 ```
 
 ## Notes
