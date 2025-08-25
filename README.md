@@ -34,12 +34,13 @@ python examples/first_get.py
 
 ```text
 src/
-  clients/       # API client modules
-  models/        # Pydantic models
-  services/      # orchestration/business logic
-  utils/         # helpers (retry, logging)
-tests/
-examples/
+  api_mastery/
+    clients/       # API client modules
+    models/        # Pydantic models
+    services/      # orchestration/business logic
+    utils/         # helpers (retry, logging)
+  tests/
+  examples/
 ```
 
 ## Notes
